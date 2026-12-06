@@ -1,0 +1,1078 @@
+{
+ "kpi": {
+  "transactions": 13305915,
+  "etiquetees": 8914963,
+  "fraudes": 13332,
+  "taux_fraude_pct": 0.15,
+  "clients": 1219,
+  "cartes": 4071,
+  "periode": "2010–2019"
+ },
+ "mensuel": [
+  {
+   "mois": "2010-01",
+   "transactions": 101209,
+   "taux_fraude_pct": 0.157
+  },
+  {
+   "mois": "2010-02",
+   "transactions": 93470,
+   "taux_fraude_pct": 0.412
+  },
+  {
+   "mois": "2010-03",
+   "transactions": 103345,
+   "taux_fraude_pct": 0.377
+  },
+  {
+   "mois": "2010-04",
+   "transactions": 100169,
+   "taux_fraude_pct": 0.355
+  },
+  {
+   "mois": "2010-05",
+   "transactions": 104773,
+   "taux_fraude_pct": 0.39
+  },
+  {
+   "mois": "2010-06",
+   "transactions": 102677,
+   "taux_fraude_pct": 0.265
+  },
+  {
+   "mois": "2010-07",
+   "transactions": 106034,
+   "taux_fraude_pct": 0.344
+  },
+  {
+   "mois": "2010-08",
+   "transactions": 107547,
+   "taux_fraude_pct": 0.318
+  },
+  {
+   "mois": "2010-09",
+   "transactions": 103902,
+   "taux_fraude_pct": 0.277
+  },
+  {
+   "mois": "2010-10",
+   "transactions": 106150,
+   "taux_fraude_pct": 0.314
+  },
+  {
+   "mois": "2010-11",
+   "transactions": 103721,
+   "taux_fraude_pct": 0.317
+  },
+  {
+   "mois": "2010-12",
+   "transactions": 107883,
+   "taux_fraude_pct": 0.197
+  },
+  {
+   "mois": "2011-01",
+   "transactions": 107821,
+   "taux_fraude_pct": 0.051
+  },
+  {
+   "mois": "2011-02",
+   "transactions": 97395,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-03",
+   "transactions": 108235,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-04",
+   "transactions": 105662,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-05",
+   "transactions": 108946,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-06",
+   "transactions": 106239,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-07",
+   "transactions": 110196,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-08",
+   "transactions": 111001,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-09",
+   "transactions": 106830,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-10",
+   "transactions": 110421,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-11",
+   "transactions": 106955,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2011-12",
+   "transactions": 111069,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2012-01",
+   "transactions": 111384,
+   "taux_fraude_pct": 0.166
+  },
+  {
+   "mois": "2012-02",
+   "transactions": 100675,
+   "taux_fraude_pct": 0.168
+  },
+  {
+   "mois": "2012-03",
+   "transactions": 111678,
+   "taux_fraude_pct": 0.15
+  },
+  {
+   "mois": "2012-04",
+   "transactions": 107559,
+   "taux_fraude_pct": 0.162
+  },
+  {
+   "mois": "2012-05",
+   "transactions": 112344,
+   "taux_fraude_pct": 0.195
+  },
+  {
+   "mois": "2012-06",
+   "transactions": 109775,
+   "taux_fraude_pct": 0.134
+  },
+  {
+   "mois": "2012-07",
+   "transactions": 112268,
+   "taux_fraude_pct": 0.153
+  },
+  {
+   "mois": "2012-08",
+   "transactions": 112644,
+   "taux_fraude_pct": 0.127
+  },
+  {
+   "mois": "2012-09",
+   "transactions": 109047,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2012-10",
+   "transactions": 112639,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2012-11",
+   "transactions": 109131,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2012-12",
+   "transactions": 112528,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2013-01",
+   "transactions": 112493,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2013-02",
+   "transactions": 103063,
+   "taux_fraude_pct": 0.048
+  },
+  {
+   "mois": "2013-03",
+   "transactions": 114387,
+   "taux_fraude_pct": 0.04
+  },
+  {
+   "mois": "2013-04",
+   "transactions": 110181,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2013-05",
+   "transactions": 114811,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2013-06",
+   "transactions": 112067,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2013-07",
+   "transactions": 116122,
+   "taux_fraude_pct": 0.1
+  },
+  {
+   "mois": "2013-08",
+   "transactions": 115658,
+   "taux_fraude_pct": 0.316
+  },
+  {
+   "mois": "2013-09",
+   "transactions": 112050,
+   "taux_fraude_pct": 0.323
+  },
+  {
+   "mois": "2013-10",
+   "transactions": 115167,
+   "taux_fraude_pct": 0.364
+  },
+  {
+   "mois": "2013-11",
+   "transactions": 111223,
+   "taux_fraude_pct": 0.263
+  },
+  {
+   "mois": "2013-12",
+   "transactions": 115586,
+   "taux_fraude_pct": 0.295
+  },
+  {
+   "mois": "2014-01",
+   "transactions": 116124,
+   "taux_fraude_pct": 0.242
+  },
+  {
+   "mois": "2014-02",
+   "transactions": 104703,
+   "taux_fraude_pct": 0.267
+  },
+  {
+   "mois": "2014-03",
+   "transactions": 115902,
+   "taux_fraude_pct": 0.29
+  },
+  {
+   "mois": "2014-04",
+   "transactions": 111810,
+   "taux_fraude_pct": 0.085
+  },
+  {
+   "mois": "2014-05",
+   "transactions": 115247,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2014-06",
+   "transactions": 112343,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2014-07",
+   "transactions": 115550,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2014-08",
+   "transactions": 116455,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2014-09",
+   "transactions": 112830,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2014-10",
+   "transactions": 115132,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2014-11",
+   "transactions": 112720,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2014-12",
+   "transactions": 116721,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2015-01",
+   "transactions": 116649,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2015-02",
+   "transactions": 104862,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2015-03",
+   "transactions": 117987,
+   "taux_fraude_pct": 0.011
+  },
+  {
+   "mois": "2015-04",
+   "transactions": 113157,
+   "taux_fraude_pct": 0.306
+  },
+  {
+   "mois": "2015-05",
+   "transactions": 117561,
+   "taux_fraude_pct": 0.244
+  },
+  {
+   "mois": "2015-06",
+   "transactions": 114838,
+   "taux_fraude_pct": 0.246
+  },
+  {
+   "mois": "2015-07",
+   "transactions": 118686,
+   "taux_fraude_pct": 0.369
+  },
+  {
+   "mois": "2015-08",
+   "transactions": 118453,
+   "taux_fraude_pct": 0.302
+  },
+  {
+   "mois": "2015-09",
+   "transactions": 114379,
+   "taux_fraude_pct": 0.226
+  },
+  {
+   "mois": "2015-10",
+   "transactions": 117621,
+   "taux_fraude_pct": 0.264
+  },
+  {
+   "mois": "2015-11",
+   "transactions": 114476,
+   "taux_fraude_pct": 0.298
+  },
+  {
+   "mois": "2015-12",
+   "transactions": 119396,
+   "taux_fraude_pct": 0.528
+  },
+  {
+   "mois": "2016-01",
+   "transactions": 117907,
+   "taux_fraude_pct": 0.395
+  },
+  {
+   "mois": "2016-02",
+   "transactions": 106674,
+   "taux_fraude_pct": 0.286
+  },
+  {
+   "mois": "2016-03",
+   "transactions": 117967,
+   "taux_fraude_pct": 0.288
+  },
+  {
+   "mois": "2016-04",
+   "transactions": 113414,
+   "taux_fraude_pct": 0.274
+  },
+  {
+   "mois": "2016-05",
+   "transactions": 118193,
+   "taux_fraude_pct": 0.278
+  },
+  {
+   "mois": "2016-06",
+   "transactions": 115341,
+   "taux_fraude_pct": 0.234
+  },
+  {
+   "mois": "2016-07",
+   "transactions": 118480,
+   "taux_fraude_pct": 0.237
+  },
+  {
+   "mois": "2016-08",
+   "transactions": 118442,
+   "taux_fraude_pct": 0.266
+  },
+  {
+   "mois": "2016-09",
+   "transactions": 114005,
+   "taux_fraude_pct": 0.28
+  },
+  {
+   "mois": "2016-10",
+   "transactions": 118274,
+   "taux_fraude_pct": 0.2
+  },
+  {
+   "mois": "2016-11",
+   "transactions": 115082,
+   "taux_fraude_pct": 0.262
+  },
+  {
+   "mois": "2016-12",
+   "transactions": 118338,
+   "taux_fraude_pct": 0.153
+  },
+  {
+   "mois": "2017-01",
+   "transactions": 118384,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-02",
+   "transactions": 107345,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-03",
+   "transactions": 118750,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-04",
+   "transactions": 115469,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-05",
+   "transactions": 118535,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-06",
+   "transactions": 115489,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-07",
+   "transactions": 118734,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-08",
+   "transactions": 118778,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-09",
+   "transactions": 115343,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-10",
+   "transactions": 118144,
+   "taux_fraude_pct": 0.0
+  },
+  {
+   "mois": "2017-11",
+   "transactions": 115450,
+   "taux_fraude_pct": 0.046
+  },
+  {
+   "mois": "2017-12",
+   "transactions": 118887,
+   "taux_fraude_pct": 0.171
+  },
+  {
+   "mois": "2018-01",
+   "transactions": 119068,
+   "taux_fraude_pct": 0.131
+  },
+  {
+   "mois": "2018-02",
+   "transactions": 106779,
+   "taux_fraude_pct": 0.168
+  },
+  {
+   "mois": "2018-03",
+   "transactions": 118591,
+   "taux_fraude_pct": 0.199
+  },
+  {
+   "mois": "2018-04",
+   "transactions": 114727,
+   "taux_fraude_pct": 0.225
+  },
+  {
+   "mois": "2018-05",
+   "transactions": 117871,
+   "taux_fraude_pct": 0.121
+  },
+  {
+   "mois": "2018-06",
+   "transactions": 114739,
+   "taux_fraude_pct": 0.117
+  },
+  {
+   "mois": "2018-07",
+   "transactions": 118699,
+   "taux_fraude_pct": 0.12
+  },
+  {
+   "mois": "2018-08",
+   "transactions": 118990,
+   "taux_fraude_pct": 0.178
+  },
+  {
+   "mois": "2018-09",
+   "transactions": 114638,
+   "taux_fraude_pct": 0.219
+  },
+  {
+   "mois": "2018-10",
+   "transactions": 117716,
+   "taux_fraude_pct": 0.16
+  },
+  {
+   "mois": "2018-11",
+   "transactions": 114730,
+   "taux_fraude_pct": 0.268
+  },
+  {
+   "mois": "2018-12",
+   "transactions": 118244,
+   "taux_fraude_pct": 0.189
+  },
+  {
+   "mois": "2019-01",
+   "transactions": 118116,
+   "taux_fraude_pct": 0.163
+  },
+  {
+   "mois": "2019-02",
+   "transactions": 106385,
+   "taux_fraude_pct": 0.158
+  },
+  {
+   "mois": "2019-03",
+   "transactions": 118548,
+   "taux_fraude_pct": 0.178
+  },
+  {
+   "mois": "2019-04",
+   "transactions": 114034,
+   "taux_fraude_pct": 0.183
+  },
+  {
+   "mois": "2019-05",
+   "transactions": 117913,
+   "taux_fraude_pct": 0.213
+  },
+  {
+   "mois": "2019-06",
+   "transactions": 115014,
+   "taux_fraude_pct": 0.171
+  },
+  {
+   "mois": "2019-07",
+   "transactions": 118906,
+   "taux_fraude_pct": 0.13
+  },
+  {
+   "mois": "2019-08",
+   "transactions": 118905,
+   "taux_fraude_pct": 0.208
+  },
+  {
+   "mois": "2019-09",
+   "transactions": 114771,
+   "taux_fraude_pct": 0.117
+  },
+  {
+   "mois": "2019-10",
+   "transactions": 117374,
+   "taux_fraude_pct": 0.226
+  }
+ ],
+ "lieu": [
+  {
+   "lieu": "États-Unis (en magasin)",
+   "transactions": 7811476,
+   "taux_fraude_pct": 0.016,
+   "part_fraudes_pct": 9.3
+  },
+  {
+   "lieu": "En ligne",
+   "transactions": 1043975,
+   "taux_fraude_pct": 0.841,
+   "part_fraudes_pct": 65.8
+  },
+  {
+   "lieu": "Étranger",
+   "transactions": 59512,
+   "taux_fraude_pct": 5.577,
+   "part_fraudes_pct": 24.9
+  }
+ ],
+ "heure": [
+  {
+   "heure": 0,
+   "taux_fraude_pct": 0.014,
+   "volume_pct": 1.0565376375844877
+  },
+  {
+   "heure": 1,
+   "taux_fraude_pct": 0.049,
+   "volume_pct": 0.8686813345793958
+  },
+  {
+   "heure": 2,
+   "taux_fraude_pct": 0.05,
+   "volume_pct": 0.8476455771737607
+  },
+  {
+   "heure": 3,
+   "taux_fraude_pct": 0.154,
+   "volume_pct": 0.7776842103680957
+  },
+  {
+   "heure": 4,
+   "taux_fraude_pct": 0.185,
+   "volume_pct": 0.8641645463690397
+  },
+  {
+   "heure": 5,
+   "taux_fraude_pct": 0.198,
+   "volume_pct": 1.3750651495970025
+  },
+  {
+   "heure": 6,
+   "taux_fraude_pct": 0.09,
+   "volume_pct": 5.7031478105789795
+  },
+  {
+   "heure": 7,
+   "taux_fraude_pct": 0.09,
+   "volume_pct": 6.777106271909898
+  },
+  {
+   "heure": 8,
+   "taux_fraude_pct": 0.09,
+   "volume_pct": 6.61736528453699
+  },
+  {
+   "heure": 9,
+   "taux_fraude_pct": 0.146,
+   "volume_pct": 6.586717260706987
+  },
+  {
+   "heure": 10,
+   "taux_fraude_pct": 0.258,
+   "volume_pct": 6.549808863201065
+  },
+  {
+   "heure": 11,
+   "taux_fraude_pct": 0.255,
+   "volume_pct": 7.092116551172918
+  },
+  {
+   "heure": 12,
+   "taux_fraude_pct": 0.217,
+   "volume_pct": 7.165970923457725
+  },
+  {
+   "heure": 13,
+   "taux_fraude_pct": 0.225,
+   "volume_pct": 6.769192498223535
+  },
+  {
+   "heure": 14,
+   "taux_fraude_pct": 0.184,
+   "volume_pct": 6.672040216700617
+  },
+  {
+   "heure": 15,
+   "taux_fraude_pct": 0.171,
+   "volume_pct": 6.448425380742324
+  },
+  {
+   "heure": 16,
+   "taux_fraude_pct": 0.151,
+   "volume_pct": 6.498448246512924
+  },
+  {
+   "heure": 17,
+   "taux_fraude_pct": 0.161,
+   "volume_pct": 3.6241776683527593
+  },
+  {
+   "heure": 18,
+   "taux_fraude_pct": 0.156,
+   "volume_pct": 3.5514957069844506
+  },
+  {
+   "heure": 19,
+   "taux_fraude_pct": 0.138,
+   "volume_pct": 3.4378244562662545
+  },
+  {
+   "heure": 20,
+   "taux_fraude_pct": 0.014,
+   "volume_pct": 3.1838171219341174
+  },
+  {
+   "heure": 21,
+   "taux_fraude_pct": 0.016,
+   "volume_pct": 3.1904833301580537
+  },
+  {
+   "heure": 22,
+   "taux_fraude_pct": 0.005,
+   "volume_pct": 3.148051073526323
+  },
+  {
+   "heure": 23,
+   "taux_fraude_pct": 0.02,
+   "volume_pct": 1.1940328793622987
+  }
+ ],
+ "categories": [
+  {
+   "categorie": "Passenger Railways",
+   "transactions": 11877,
+   "taux_fraude_pct": 2.004,
+   "lift": 13.4
+  },
+  {
+   "categorie": "Amusement Parks, Carnivals, Circuses",
+   "transactions": 7735,
+   "taux_fraude_pct": 1.59,
+   "lift": 10.63
+  },
+  {
+   "categorie": "Florists Supplies, Nursery Stock and Flowers",
+   "transactions": 6051,
+   "taux_fraude_pct": 1.587,
+   "lift": 10.61
+  },
+  {
+   "categorie": "Non-Precious Metal Services",
+   "transactions": 7003,
+   "taux_fraude_pct": 1.457,
+   "lift": 9.74
+  },
+  {
+   "categorie": "Gardening Supplies",
+   "transactions": 10689,
+   "taux_fraude_pct": 1.282,
+   "lift": 8.57
+  },
+  {
+   "categorie": "Industrial Equipment and Supplies",
+   "transactions": 10591,
+   "taux_fraude_pct": 1.218,
+   "lift": 8.14
+  },
+  {
+   "categorie": "Non-Ferrous Metal Foundries",
+   "transactions": 7342,
+   "taux_fraude_pct": 1.199,
+   "lift": 8.01
+  },
+  {
+   "categorie": "Digital Goods - Media, Books, Apps",
+   "transactions": 41967,
+   "taux_fraude_pct": 1.07,
+   "lift": 7.15
+  },
+  {
+   "categorie": "Semiconductors and Related Devices",
+   "transactions": 10671,
+   "taux_fraude_pct": 1.05,
+   "lift": 7.02
+  },
+  {
+   "categorie": "Electroplating, Plating, Polishing Services",
+   "transactions": 5617,
+   "taux_fraude_pct": 1.015,
+   "lift": 6.79
+  },
+  {
+   "categorie": "Miscellaneous Metalwork",
+   "transactions": 5528,
+   "taux_fraude_pct": 1.013,
+   "lift": 6.77
+  },
+  {
+   "categorie": "Ironwork",
+   "transactions": 5333,
+   "taux_fraude_pct": 0.919,
+   "lift": 6.14
+  }
+ ],
+ "montant": [
+  {
+   "tranche": "≤ 0 $",
+   "transactions": 449972,
+   "taux_fraude_pct": 0.11
+  },
+  {
+   "tranche": "0-10 $",
+   "transactions": 1947741,
+   "taux_fraude_pct": 0.109
+  },
+  {
+   "tranche": "10-50 $",
+   "transactions": 3537973,
+   "taux_fraude_pct": 0.08
+  },
+  {
+   "tranche": "50-100 $",
+   "transactions": 2021073,
+   "taux_fraude_pct": 0.139
+  },
+  {
+   "tranche": "100-146 $",
+   "transactions": 513192,
+   "taux_fraude_pct": 0.324
+  },
+  {
+   "tranche": "146-500 $",
+   "transactions": 416150,
+   "taux_fraude_pct": 0.737
+  },
+  {
+   "tranche": "> 500 $",
+   "transactions": 28862,
+   "taux_fraude_pct": 1.223
+  }
+ ],
+ "indicateurs": [
+  {
+   "indicateur": "Montant ≥ revenu mensuel",
+   "alertes": 92,
+   "part_alertes_%": 0.001,
+   "precision_%": 20.652,
+   "lift": 138.099,
+   "rappel_%": 0.143
+  },
+  {
+   "indicateur": "Étranger",
+   "alertes": 59512,
+   "part_alertes_%": 0.668,
+   "precision_%": 5.577,
+   "lift": 37.293,
+   "rappel_%": 24.895
+  },
+  {
+   "indicateur": "Score v1 ≥ 3",
+   "alertes": 19011,
+   "part_alertes_%": 0.213,
+   "precision_%": 1.725,
+   "lift": 11.537,
+   "rappel_%": 2.46
+  },
+  {
+   "indicateur": "Erreur de sécurité",
+   "alertes": 36142,
+   "part_alertes_%": 0.405,
+   "precision_%": 1.021,
+   "lift": 6.827,
+   "rappel_%": 2.768
+  },
+  {
+   "indicateur": "Montant ≥ 80 % limite",
+   "alertes": 98979,
+   "part_alertes_%": 1.11,
+   "precision_%": 0.936,
+   "lift": 6.256,
+   "rappel_%": 6.946
+  },
+  {
+   "indicateur": "En ligne",
+   "alertes": 1043975,
+   "part_alertes_%": 11.71,
+   "precision_%": 0.841,
+   "lift": 5.623,
+   "rappel_%": 65.849
+  },
+  {
+   "indicateur": "Montant > 146 $",
+   "alertes": 445012,
+   "part_alertes_%": 4.992,
+   "precision_%": 0.768,
+   "lift": 5.137,
+   "rappel_%": 25.645
+  },
+  {
+   "indicateur": "Après expiration / avant ouverture",
+   "alertes": 274,
+   "part_alertes_%": 0.003,
+   "precision_%": 0.365,
+   "lift": 2.44,
+   "rappel_%": 0.008
+  },
+  {
+   "indicateur": "Rafale ≤ 1 min",
+   "alertes": 128863,
+   "part_alertes_%": 1.445,
+   "precision_%": 0.22,
+   "lift": 1.469,
+   "rappel_%": 2.123
+  },
+  {
+   "indicateur": "Montant négatif",
+   "alertes": 442779,
+   "part_alertes_%": 4.967,
+   "precision_%": 0.111,
+   "lift": 0.74,
+   "rappel_%": 3.675
+  },
+  {
+   "indicateur": "Nuit",
+   "alertes": 902832,
+   "part_alertes_%": 10.127,
+   "precision_%": 0.068,
+   "lift": 0.456,
+   "rappel_%": 4.613
+  },
+  {
+   "indicateur": "Doublon de contenu",
+   "alertes": 44,
+   "part_alertes_%": 0.0,
+   "precision_%": 0.0,
+   "lift": 0.0,
+   "rappel_%": 0.0
+  }
+ ],
+ "segments": [
+  {
+   "segment": 0,
+   "profil": "seniors, peu endettés",
+   "clients": 304,
+   "revenu": 34205.0,
+   "age": 72.0,
+   "taux_fraude_pct": 0.176
+  },
+  {
+   "segment": 1,
+   "profil": "actifs 45-64 ans, fort endettement",
+   "clients": 304,
+   "revenu": 42022.0,
+   "age": 51.0,
+   "taux_fraude_pct": 0.151
+  },
+  {
+   "segment": 2,
+   "profil": "actifs 45-64 ans, revenu douteux (< 1 000 $)",
+   "clients": 11,
+   "revenu": 553.0,
+   "age": 63.0,
+   "taux_fraude_pct": 0.283
+  },
+  {
+   "segment": 3,
+   "profil": "actifs 45-64 ans, score de crédit faible",
+   "clients": 200,
+   "revenu": 40897.0,
+   "age": 50.0,
+   "taux_fraude_pct": 0.127
+  },
+  {
+   "segment": 4,
+   "profil": "jeunes actifs",
+   "clients": 400,
+   "revenu": 42725.0,
+   "age": 41.0,
+   "taux_fraude_pct": 0.135
+  }
+ ],
+ "scores": [
+  {
+   "budget_alertes_%": 0.1,
+   "score": "Score v1 (phase 2)",
+   "alertes": 2649,
+   "precision_%": 0.23,
+   "lift": 1.9,
+   "rappel_%": 0.19
+  },
+  {
+   "budget_alertes_%": 0.1,
+   "score": "Score v2 (phase 3)",
+   "alertes": 2649,
+   "precision_%": 1.77,
+   "lift": 14.87,
+   "rappel_%": 1.49
+  },
+  {
+   "budget_alertes_%": 0.5,
+   "score": "Score v1 (phase 2)",
+   "alertes": 13246,
+   "precision_%": 0.28,
+   "lift": 2.34,
+   "rappel_%": 1.17
+  },
+  {
+   "budget_alertes_%": 0.5,
+   "score": "Score v2 (phase 3)",
+   "alertes": 13246,
+   "precision_%": 2.81,
+   "lift": 23.54,
+   "rappel_%": 11.77
+  },
+  {
+   "budget_alertes_%": 1.0,
+   "score": "Score v1 (phase 2)",
+   "alertes": 26492,
+   "precision_%": 0.21,
+   "lift": 1.74,
+   "rappel_%": 1.74
+  },
+  {
+   "budget_alertes_%": 1.0,
+   "score": "Score v2 (phase 3)",
+   "alertes": 26492,
+   "precision_%": 1.62,
+   "lift": 13.57,
+   "rappel_%": 13.57
+  },
+  {
+   "budget_alertes_%": 2.0,
+   "score": "Score v1 (phase 2)",
+   "alertes": 52984,
+   "precision_%": 0.14,
+   "lift": 1.2,
+   "rappel_%": 2.4
+  },
+  {
+   "budget_alertes_%": 2.0,
+   "score": "Score v2 (phase 3)",
+   "alertes": 52984,
+   "precision_%": 1.03,
+   "lift": 8.6,
+   "rappel_%": 17.21
+  },
+  {
+   "budget_alertes_%": 5.0,
+   "score": "Score v1 (phase 2)",
+   "alertes": 132461,
+   "precision_%": 0.15,
+   "lift": 1.27,
+   "rappel_%": 6.33
+  },
+  {
+   "budget_alertes_%": 5.0,
+   "score": "Score v2 (phase 3)",
+   "alertes": 132461,
+   "precision_%": 0.91,
+   "lift": 7.67,
+   "rappel_%": 38.34
+  }
+ ]
+}

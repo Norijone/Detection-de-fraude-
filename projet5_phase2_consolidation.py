@@ -56,14 +56,14 @@ for col in ["transaction_id", "client_id", "card_id", "merchant_id", "mcc"]:
 print(f"transactions chargées : {len(tx):,} lignes ({time.time()-t0:.0f} s)")
 
 # ---------- étiquettes et MCC
-with open(DATA / "fraud_labels.json") as f:
+with open(DATA / "fraud_labels.json", encoding="utf-8") as f:
     lab = json.load(f)["target"]
 lab = pd.Series(lab)
 lab.index = lab.index.astype("int32")
 fr = tx["transaction_id"].map(lab.map({"Yes": 1, "No": 0}))
 tx["fraud"] = fr.astype("float32")            # NaN = non étiquetée (inconnu, pas non-fraude)
 del lab, fr
-with open(DATA / "mcc_codes.json") as f:
+with open(DATA / "mcc_codes.json", encoding="utf-8") as f:
     mcc = {int(k): v for k, v in json.load(f).items()}
 tx["categorie"] = tx["mcc"].map(mcc).astype("category")
 

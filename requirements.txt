@@ -1,0 +1,11 @@
+pandas>=3.0,<4
+pyarrow>=19
+numpy>=2.1
+scipy>=1.14
+scikit-learn>=1.6
+matplotlib>=3.9
+openpyxl>=3.1
+nbformat>=5.10
+nbclient>=0.10
+ipykernel>=6.29
+notebook>=7.2

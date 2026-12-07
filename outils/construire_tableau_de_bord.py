@@ -1,7 +1,9 @@
 import json, sys
 from pathlib import Path
-src = Path(sys.argv[1]); out = Path(sys.argv[2])
-D = json.loads(src.read_text())
+ICI = Path(__file__).resolve().parent
+src = Path(sys.argv[1]) if len(sys.argv) > 1 else ICI.parent / "sorties" / "tableau_de_bord_donnees.json"
+out = Path(sys.argv[2]) if len(sys.argv) > 2 else ICI.parent / "sorties" / "tableau_de_bord_fraude.html"
+D = json.loads(src.read_text(encoding="utf-8"))
 data_js = json.dumps(D, ensure_ascii=False)
 
 HTML = r"""<!DOCTYPE html>
@@ -117,6 +119,6 @@ const tind = document.getElementById('tb-ind');
 row(tind, [['Indicateur'], ['Alertes', 1], ['Précision', 1], ['Lift', 1], ['Rappel', 1]], true);
 D.indicateurs.forEach(r => row(tind, [[r.indicateur], [fr(r.alertes), 1], [pct(r['precision_%'], 2), 1], [fr(r.lift, 1), 1], [pct(r['rappel_%'], 1), 1]]));
 </script></body></html>"""
-chartjs = Path(sys.argv[3] if len(sys.argv) > 3 else "vendor/chart.umd.js").read_text()  # Chart.js 4.4.1 (MIT), intégré pour fonctionner hors ligne
+chartjs = Path(sys.argv[3] if len(sys.argv) > 3 else ICI / "chart.umd.js").read_text(encoding="utf-8")  # Chart.js 4.4.1 (MIT), intégré pour fonctionner hors ligne
 out.write_text(HTML.replace("__DATA__", data_js).replace("__CHARTJS__", chartjs.replace("</script>", "<\\/script>")), encoding="utf-8")
 print("ok", out, len(HTML) + len(data_js))
